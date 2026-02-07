@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>For My Rose, Averi 🌹</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: radial-gradient(circle at top, #ffdde1, #ee9ca7);
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+}
+
+/* Floating roses */
+.rose {
+    position: absolute;
+    font-size: 2.2rem;
+    animation: floatUp 10s linear infinite;
+    opacity: 0.8;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(-10vh) rotate(360deg);
+        opacity: 1;
+    }
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 600px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3.2rem;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-weight: 300;
+    margin-bottom: 25px;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+.signature {
+    margin-top: 30px;
+    font-family: 'Great Vibes', cursive;
+    font-size: 2rem;
+}
+
+button {
+    margin-top: 25px;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 30px;
+    background: #ff4d6d;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff1e4d;
+    transform: scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1>Averi 🌹</h1>
+        <h2>My Rose, I’m Sorry</h2>
+
+        <p>
+            I know I missed Rose Day, and I’m truly sorry for that.
+            But please know this — every single day, you are my rose.
+            The one who makes my world softer, brighter, and warmer.
+        </p>
+
+        <p>
+            I may have missed a date on the calendar,
+            but I never miss loving you,
+            thinking about you,
+            or appreciating how special you are to me.
+        </p>
+
+        <p>
+            This little website is my bouquet —
+            full of roses, love, and a promise
+            to make you smile the way you make me smile every day.
+        </p>
+
+        <button onclick="alert('🌹 I love you, Averi. Will you forgive me? 💖')">
+            Forgive Me? 💕
+        </button>
+
+        <div class="signature">
+            Forever Yours 💗
+        </div>
+    </div>
+</div>
+
+<script>
+function createRose() {
+    const rose = document.createElement('div');
+    rose.className = 'rose';
+    rose.innerText = '🌹';
+    rose.style.left = Math.random() * 100 + 'vw';
+    rose.style.animationDuration = (8 + Math.random() * 5) + 's';
+    document.body.appendChild(rose);
+
+    setTimeout(() => {
+        rose.remove();
+    }, 12000);
+}
+
+setInterval(createRose, 500);
+</script>
+
+</body>
+</html>
